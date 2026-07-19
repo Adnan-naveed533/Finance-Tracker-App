@@ -39,25 +39,32 @@ Make sure you have Node.js and npm installed on your machine.
   npm install npm@latest -g
  ** Installation**
  1. Clone the repo
-     git clone [https://github.com/Adnan-naveed533/Finance-Tracker-App.git](https://github.com/Adnan-naveed533/Finance-Tracker-App.git)
- 2. Setup Backend
+  git clone [https://github.com/Adnan-naveed533/Finance-Tracker-App.git](https://github.com/Adnan-naveed533/Finance-Tracker-App.git)
+  ---
+##Setup Backend
+    
     cd backend
+
     npm install
-Create a .env file in the backend directory and add your variables:
-Code snippet
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-Run the backend server:
-npm start
-3. Setup Frontend
-Open a new terminal and navigate to the frontend folder:
-cd frontend
-npm install
-npm run dev
+##Create a .env file in the backend directory and add your variables:
+
+    Code snippet
+    PORT=5000
+    MONGO_URI=your_mongodb_connection_string
+##Run the backend server:
+
+    npm start
+## Setup Frontend
+##Open a new terminal and navigate to the frontend folder:
+
+    cd frontend
+    npm install
+    npm run dev
 <img width="1047" height="464" alt="image" src="https://github.com/user-attachments/assets/3228c752-db02-4186-a24d-fe8e71429a9c" />
-🤝 Contributing
+##🤝 Contributing
 Contributions, issues, and feature requests are welcome!
 Feel free to check the issues page.
-👤 Author
+---
+##👤 Author
 Adnan Naveed
     GitHub: @Adnan-naveed533
