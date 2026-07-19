@@ -61,10 +61,14 @@ Make sure you have Node.js and npm installed on your machine.
     npm install
     npm run dev
 <img width="1047" height="464" alt="image" src="https://github.com/user-attachments/assets/3228c752-db02-4186-a24d-fe8e71429a9c" />
-##🤝 Contributing
-Contributions, issues, and feature requests are welcome!
-Feel free to check the issues page.
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to check the issues page if you want to contribute.
+
 ---
-##👤 Author
-Adnan Naveed
-    GitHub: @Adnan-naveed533
+
+## 👤 Author
+
+**Adnan Naveed**
+
+* **GitHub:** [@Adnan-naveed533](https://github.com/Adnan-naveed533)
